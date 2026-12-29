@@ -174,10 +174,10 @@ kubectl get pvc -n monitoring
 
 Add screenshots captured from your own environment under a
 `screenshots/` directory, then link them here:
-![application](app.png)
-![loginpage](login.png)
-![nodes/pods](1.png)
-![services](2.png)
+![application](screenshots/app.png)
+![loginpage](screenshots/login.png)
+![nodes/pods](screenshots/1.png)
+![services](screenshots/2.png)
 
 
 
