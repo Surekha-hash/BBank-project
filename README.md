@@ -174,16 +174,12 @@ kubectl get pvc -n monitoring
 
 Add screenshots captured from your own environment under a
 `screenshots/` directory, then link them here:
+![application](app.png)
+![loginpage](login.png)
+![nodes/pods](1.png)
+![services](2.png)
 
--   Jenkins pipeline successful execution.
--   EKS cluster and worker nodes.
--   BBank application running in the browser.
--   Kubernetes workloads (`kubectl get pods -A`).
--   Prometheus targets or query page.
--   Grafana dashboard showing live metrics.
 
-Do not include screenshots that expose account IDs, public IPs,
-passwords, tokens, kubeconfig contents, or other sensitive information.
 
 ## Security notes
 
